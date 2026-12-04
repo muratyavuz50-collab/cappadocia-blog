@@ -1,3 +1,4 @@
+import {michelinArticle} from "./michelin-2027.mjs";
 import { expandArticles } from "./editorial.mjs";
 export const site = {
   name: "CappadociaBlog.com",
@@ -298,3 +299,9 @@ export const site = {
   ]
 };
 site.articles=expandArticles(site.articles);
+
+site.articles.unshift(michelinArticle);
+
+for (const article of site.articles) {
+ if (article.slug === "michelin-guide-cappadocia") article.relatedSlugs=["michelin-2027-cappadocia",...(article.relatedSlugs||[])];
+}
