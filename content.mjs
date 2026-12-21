@@ -1,3 +1,4 @@
+import {januaryArticle} from "./csi-2026-12-21-january.mjs";
 import {michelinArticle} from "./michelin-2027.mjs";
 import { expandArticles } from "./editorial.mjs";
 export const site = {
@@ -300,7 +301,7 @@ export const site = {
 };
 site.articles=expandArticles(site.articles);
 
-site.articles.unshift(michelinArticle);
+site.articles.unshift(januaryArticle, michelinArticle);
 
 for (const article of site.articles) {
  if (article.slug === "michelin-guide-cappadocia") article.relatedSlugs=["michelin-2027-cappadocia",...(article.relatedSlugs||[])];

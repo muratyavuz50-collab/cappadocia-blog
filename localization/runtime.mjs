@@ -1,3 +1,4 @@
+import {januaryTranslations} from '../csi-2026-12-21-january.mjs';
 import {michelinTranslations} from "../michelin-2027.mjs";
 import {bookingTranslations} from '../booking.mjs';
 import {languages,localizeHTML,localePath,barePath} from './engine.mjs';
@@ -10,7 +11,7 @@ const catalog={...baseCatalog,...bookingCatalog};
 import interfaceCopy from './interface.json';
 import {cavetableTranslations} from '../cavetable.mjs';
 
-const dictionaries={tr:{...tr,...michelinTranslations.tr,...cavetableTranslations.tr,...bookingTranslations.tr},es:{...es,...michelinTranslations.es,...cavetableTranslations.es,...bookingTranslations.es},zh:{...zh,...michelinTranslations.zh,...cavetableTranslations.zh,...bookingTranslations.zh}};
+const dictionaries={tr:{...tr,...michelinTranslations.tr,...cavetableTranslations.tr,...bookingTranslations.tr,...januaryTranslations.tr},es:{...es,...michelinTranslations.es,...cavetableTranslations.es,...bookingTranslations.es,...januaryTranslations.es},zh:{...zh,...michelinTranslations.zh,...cavetableTranslations.zh,...bookingTranslations.zh,...januaryTranslations.zh}};
 const privatePath=path=>/^\/(admin|account|api|signin-with-chatgpt|signout-with-chatgpt)(\/|$)/.test(path);
 
 export async function localizedResponse(request,env,handle,canonicalOrigin){

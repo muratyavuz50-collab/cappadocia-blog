@@ -1,3 +1,4 @@
+import {januarySlug,januaryImage} from "./csi-2026-12-21-january.mjs";
 import { cavetableSlug, cavetableImages } from "./cavetable.mjs";
 // Verified Commons source metadata; resized photographs retain their stated licences.
 export const articleImages = {
@@ -561,3 +562,5 @@ Object.assign(articleImages, {
 // First-party CaveTable photographs, embedded from the official website.
 articleImages[cavetableSlug] = cavetableImages.hero;
 articleExtras[cavetableSlug] = cavetableImages.extras;
+
+articleImages[januarySlug]=januaryImage;
