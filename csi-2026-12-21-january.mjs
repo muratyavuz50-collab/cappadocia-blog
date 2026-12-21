@@ -46,7 +46,7 @@ const copy={
       ]
     ],
     "cta": "Check Discovery Balloons flight details on GetYourGuide (affiliate link)",
-    "alt": "Winter panorama of Göreme, Cappadocia; archival photograph from March 2012.",
+    "alt": "Two hot air balloons above snow-covered fields and rocky valleys in Cappadocia.",
     "sources": [
       "CappadociaBlog: hot-air balloon guide",
       "CappadociaBlog: winter guide",
@@ -101,7 +101,7 @@ const copy={
       ]
     ],
     "cta": "Discovery Balloons uçuş ayrıntılarını GetYourGuide’da inceleyin (satış ortaklığı bağlantısı)",
-    "alt": "Kapadokya, Göreme’nin kış panoraması; Mart 2012 arşiv fotoğrafı.",
+    "alt": "Kapadokya’da karla kaplı tarlaların ve kayalık vadilerin üzerinde iki sıcak hava balonu.",
     "sources": [
       "CappadociaBlog: sıcak hava balonu rehberi",
       "CappadociaBlog: kış rehberi",
@@ -156,7 +156,7 @@ const copy={
       ]
     ],
     "cta": "Consulta los detalles del vuelo de Discovery Balloons en GetYourGuide (enlace de afiliación)",
-    "alt": "Panorámica invernal de Göreme, Capadocia; fotografía de archivo de marzo de 2012.",
+    "alt": "Dos globos aerostáticos sobre los campos nevados y los valles rocosos de Capadocia.",
     "sources": [
       "CappadociaBlog: guía de globos aerostáticos",
       "CappadociaBlog: guía de invierno",
@@ -211,7 +211,7 @@ const copy={
       ]
     ],
     "cta": "在 GetYourGuide 查看 Discovery Balloons 航班详情（联盟链接）",
-    "alt": "卡帕多奇亚格雷梅冬季全景；2012年3月的档案照片。",
+    "alt": "两只热气球飞过卡帕多奇亚积雪覆盖的田野与岩石山谷。",
     "sources": [
       "CappadociaBlog：热气球指南",
       "CappadociaBlog：冬季指南",
@@ -223,14 +223,14 @@ const copy={
 };
 export const januarySlug="cappadocia-january-sunrise-balloon-clothing";
 export const januaryArticle={slug:januarySlug,title:copy.en.title,seoTitle:copy.en.seoTitle,category:"Hot-Air Balloons",dek:copy.en.dek,metaDescription:copy.en.dek,intro:copy.en.intro,sections:copy.en.sections,faq:copy.en.faq,readTime:3,datePublished:"2026-12-21T18:00:00Z",updatedAt:"2026-12-21T18:00:00Z",sourceCheckedAt:"2026-12-21",relatedSlugs:["cappadocia-in-winter","cappadocia-packing-list","cappadocia-hot-air-balloon-guide"],approvedCta:{label:copy.en.cta,url:"https://www.getyourguide.com/cappadocia-l1400/cappadocia-goreme-hot-air-balloon-flight-at-sunrise-t26992/?partner_id=GTS1OZ5&cmp=cb_homepage_experiences_recommendation_discovery"},sources:["https://www.cappadociablog.com/articles/cappadocia-hot-air-balloon-guide/","https://www.cappadociablog.com/articles/cappadocia-in-winter/","https://www.cappadociablog.com/","https://www.getyourguide.com/cappadocia-l1400/cappadocia-goreme-hot-air-balloon-flight-at-sunrise-t26992/?partner_id=GTS1OZ5&cmp=cb_homepage_experiences_recommendation_discovery","https://goturkiye.com/blog/cappadocia-hot-air-balloons-things-to-know-before-you-fly"].map((url,i)=>({url,label:copy.en.sources[i]}))};
-export const januaryImage={src:"https://upload.wikimedia.org/wikipedia/commons/f/f0/Winter_in_Goreme.jpg",alt:copy.en.alt,width:1280,height:853,source:"https://commons.wikimedia.org/wiki/File:Winter_in_Goreme.jpg",author:"Cetintas555",license:"CC BY-SA 4.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/4.0/",title:"Winter in Goreme.jpg",modified:false,reviewed:"2026-12-21"};
+// Internal provenance only; owner-authorized first-party group image, verified original 2400 × 1564.
+export const januaryImage={src:"https://cappadociaballoonflights.com/images/blog/balloons-winter-snow-cappadocia.jpg",alt:copy.en.alt,width:2400,height:1564,provenance:{ownerAuthorized:true,officialPage:"https://cappadociaballoonflights.com/en/blog/cappadocia-balloon-season",verifiedOriginal:true},modified:false,reviewed:"2026-12-21"};
 function pairs(source,target,map={}){if(typeof source==="string"&&typeof target==="string")map[source]=target;else if(source&&typeof source==="object")for(const key of Object.keys(source))pairs(source[key],target?.[key],map);return map;}
 export const januaryTranslations=Object.fromEntries(["tr","es","zh"].map(lang=>{
  const c=copy[lang],map=pairs(copy.en,c);
  map[`{0}${copy.en.cta}{/0}`]=`{0}${c.cta}{/0}`;
  map[`Read ${copy.en.title}`]=({tr:`${c.title} yazısını oku`,es:`Leer: ${c.title}`,zh:`阅读：${c.title}`})[lang];
  map[`Illustrated Cappadocia field note for ${copy.en.title}`]=({tr:`${c.title} için Kapadokya gezi çizimi`,es:`Ilustración de Capadocia para ${c.title}`,zh:`${c.title}的卡帕多奇亚旅行插画`})[lang];
- map["Photo: {0}Cetintas555{/0} · {1}CC BY-SA 4.0{/1}."]={tr:"Fotoğraf: {0}Cetintas555{/0} · {1}CC BY-SA 4.0{/1}.",es:"Foto: {0}Cetintas555{/0} · {1}CC BY-SA 4.0{/1}.",zh:"图片：{0}Cetintas555{/0} · {1}CC BY-SA 4.0{/1}。"}[lang];
  map["Source information checked 2026-12-21. Routes and planning choices are editorial suggestions; live access and booking conditions remain provider-dependent."]={tr:"Kaynak bilgileri 21 Aralık 2026'da kontrol edildi. Rota ve planlama önerileri editoryal değerlendirmedir; güncel erişim ve rezervasyon koşulları hizmet sağlayıcıya bağlıdır.",es:"Información de las fuentes revisada el 21 de diciembre de 2026. Las rutas y propuestas son sugerencias editoriales; el acceso y las condiciones de reserva dependen del proveedor.",zh:"来源信息核实于2026年12月21日。路线和行程属于编辑建议；实时开放与预订条件以服务方确认为准。"}[lang];
  map["December 21, 2026"]={tr:"21 Aralık 2026",es:"21 de diciembre de 2026",zh:"2026年12月21日"}[lang];
  map["Updated {0}December 21, 2026{/0}"]={tr:"Güncelleme: {0}21 Aralık 2026{/0}",es:"Actualizado el {0}21 de diciembre de 2026{/0}",zh:"更新于 {0}2026年12月21日{/0}"}[lang];
