@@ -1,3 +1,4 @@
+import {fieldNotes,routeNotes} from "./editorial-qa-20261221.mjs";
 // Original editorial planning guides. Operational facts link to primary sources.
 export const sources = {
  destination: {label:"GoTürkiye: Cappadocia destination guide",url:"https://goturkiye.com/cappadocia"},
@@ -11,7 +12,7 @@ export const sources = {
  airport: {label:"DHMI: Cappadocia Airport transport information",url:"https://www.dhmi.gov.tr/Sayfalar/Havalimani/Kapadokya/Ulasim.aspx"}
 };
 const section=(heading,text,list=[])=>({heading,paragraphs:text.split("\n\n"),list});
-const guide=(slug,title,category,dek,intro,blocks,checklist,faq,sourceKeys,relatedSlugs=[],route=[])=>({slug,title,category,dek,intro,sections:blocks.map(([h,t])=>section(h,t)).concat(section("Before you go", "Use this checklist to resolve the details that can change your day. Save the written confirmations alongside your hotel address so a last-minute change does not mean starting the research again.",checklist)),faq,sources:sourceKeys.map(k=>sources[k]),relatedSlugs,route,datePublished:"2026-10-06T08:00:00Z",updatedAt:"2026-10-06T08:00:00Z",cmp:`cb_${slug.replaceAll("-","_")}`});
+const guide=(slug,title,category,dek,intro,blocks,checklist,faq,sourceKeys,relatedSlugs=[],route=[])=>({slug,title,category,dek,intro,sections:blocks.map(([h,t],i)=>{const item=section(h,t);if(i===2&&routeNotes[slug])item.paragraphs.push(routeNotes[slug].en);return item}).concat(section("Before you go", fieldNotes[slug]?.en ?? "Use this checklist to resolve the details that can change your day. Save the written confirmations alongside your hotel address so a last-minute change does not mean starting the research again.",checklist)),faq,sources:sourceKeys.map(k=>sources[k]),relatedSlugs,route,datePublished:"2026-10-06T08:00:00Z",trimPromotions:Boolean(fieldNotes[slug]),updatedAt:fieldNotes[slug]?"2026-12-21T19:34:00Z":"2026-10-06T08:00:00Z",cmp:`cb_${slug.replaceAll("-","_")}`});
 
 export const newGuides = [
 guide("two-day-cappadocia-itinerary","2 Days in Cappadocia: A Focused First-Visit Itinerary","Itineraries","Two full days, one regional route and two chances at a balloon morning.",

@@ -1,3 +1,4 @@
+import {qaTranslations} from '../editorial-qa-20261221.mjs';
 import {januaryTranslations} from '../csi-2026-12-21-january.mjs';
 import {bookingTranslations} from '../booking.mjs';
 import assert from 'node:assert/strict';
@@ -9,7 +10,7 @@ export async function checkDictionaries(directory){
   const catalog={...JSON.parse(await readFile(new URL('catalog.json',directory),'utf8')),...JSON.parse(await readFile(new URL('booking-catalog.json',directory),'utf8'))};
   const counts={};
   for(const lang of ['tr','es','zh']){
-    const supplemental={...cavetableTranslations[lang],...bookingTranslations[lang],...januaryTranslations[lang]};
+    const supplemental={...cavetableTranslations[lang],...bookingTranslations[lang],...januaryTranslations[lang],...qaTranslations[lang]};
     const dictionary={...JSON.parse(await readFile(new URL(lang+'.json',directory),'utf8')),...supplemental};
     const missing=Object.keys(catalog).filter(key=>!Object.hasOwn(dictionary,key));
     assert.equal(missing.length,0,`${lang}: ${missing.length} missing translations, first: ${missing.slice(0,3).join(' | ')}`);
