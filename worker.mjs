@@ -1,3 +1,4 @@
+import pilotCopy from './pilot-copy.mjs';
 // Keep the existing CMS, security and localization worker unchanged.
 import core from './worker-core.mjs';
 import {decorateResponse} from './scripts/balloon-resource.mjs';
@@ -23,7 +24,13 @@ const planningNotes = {
   "goreme-vs-uchisar": "<p data-local-planning=\"true\">Use <a style=\"text-decoration:underline;text-underline-offset:3px\" href=\"https://goremehotels.com/en/\">Göreme Hotels</a> to shortlist addresses near the village centre, then compare the walk from each door to the bus station.</p>"
 };
 export default {...core, async fetch(request,env,context) {
-  const response = await decorateResponse(request,await core.fetch(request,env,context));
+  let response = await decorateResponse(request,await core.fetch(request,env,context));
+  const match=new URL(request.url).pathname.match(/^\/(?:(tr|es|zh)\/)?articles\/cappadocia-hot-air-balloon-guide\/?$/);
+  if(match && request.method==='GET' && response.status===200 && response.headers.get('content-type')?.includes('text/html')){
+    const html=await response.clone().text(), headers=new Headers(response.headers);
+    for(const k of ['content-length','etag','content-encoding'])headers.delete(k);
+    response=new Response(html.replace('<div class="article-actions">',()=>pilotCopy[match[1]||'en']+'<div class="article-actions">'),{headers});
+  }
   const slug = new URL(request.url).pathname.match(/^\/articles\/([a-z0-9-]+)\/?$/)?.[1];
   const note = Object.hasOwn(planningNotes,slug) && planningNotes[slug];
   if (!note || request.method !== 'GET' || response.status !== 200 ||

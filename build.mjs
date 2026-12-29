@@ -16,6 +16,9 @@ const files = {
   "/assets/cappadocia-sunrise.webp": ["./assets/cappadocia-sunrise.webp", "image/webp"],
 };
 const assets = {};
+for(const file of await readdir(new URL("./assets/pilot/", import.meta.url))) {
+ files["/assets/pilot/"+file] = ["./assets/pilot/"+file,file.endsWith(".gif")?"image/gif":"image/jpeg"];
+}
 for (const file of await readdir(new URL("./assets/articles/", import.meta.url))) {
   if (file.endsWith(".webp")) files[`/assets/articles/${file}`] = [`./assets/articles/${file}`, "image/webp"];
 }

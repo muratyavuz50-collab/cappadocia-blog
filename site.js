@@ -168,3 +168,12 @@ import { onCLS,onINP,onLCP } from 'web-vitals';
     }
   });
 })();
+
+document.addEventListener('click',e=>{
+ const b=e.target.closest('[data-cg-play]'); if(!b)return;
+ const img=b.closest('figure').querySelector('img'), playing=b.getAttribute('aria-pressed')==='true';
+ if(!img.dataset.still) img.dataset.still=img.src;
+ img.src=playing?img.dataset.still:img.dataset.gif;
+ b.setAttribute('aria-pressed',String(!playing));
+ b.textContent=playing?b.dataset.play:b.dataset.stop;
+});
