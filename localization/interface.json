@@ -1,5 +1,7 @@
 {
   "tr": {
+    "When comparing {0}Lunar Cappadocia{/0} and {1}Cave Hotel Saksagan{/1}, check the photos of the exact room you plan to book. Ask each hotel how many steps separate that room from the street, especially if you’ll be carrying luggage.": "{0}Lunar Cappadocia{/0} ile {1}Cave Hotel Saksagan{/1} arasında seçim yaparken rezervasyon yapacağınız odanın fotoğraflarına bakın. Özellikle bavul taşıyacaksanız her iki otele de sokaktan odaya kadar kaç basamak olduğunu sorun.",
+    "To compare prices on {0}Cappadocia Balloon Flights{/0}, choose two offers for the same morning and passenger count. Check how many minutes you’ll spend in the air and whether each fare includes pickup from your hotel.": "{0}Cappadocia Balloon Flights{/0} üzerinden fiyat karşılaştırırken aynı sabah ve aynı yolcu sayısı için iki teklife bakın. Her teklifte uçuşun kaç dakika süreceğini ve otelden alınma hizmetinin fiyata dâhil olup olmadığını kontrol edin.",
     "Open menu": "Menüyü aç",
     "Close menu": "Menüyü kapat",
     "Link copied": "Bağlantı kopyalandı",
@@ -45,6 +47,8 @@
     "Browse published guides": "Yayımlanan rehberlere göz atın"
   },
   "es": {
+    "When comparing {0}Lunar Cappadocia{/0} and {1}Cave Hotel Saksagan{/1}, check the photos of the exact room you plan to book. Ask each hotel how many steps separate that room from the street, especially if you’ll be carrying luggage.": "Al comparar {0}Lunar Cappadocia{/0} y {1}Cave Hotel Saksagan{/1}, fíjate en las fotos de la habitación que quieres reservar. Pregunta a cada hotel cuántos escalones hay desde la calle hasta esa habitación, sobre todo si llevas maletas.",
+    "To compare prices on {0}Cappadocia Balloon Flights{/0}, choose two offers for the same morning and passenger count. Check how many minutes you’ll spend in the air and whether each fare includes pickup from your hotel.": "Para comparar precios en {0}Cappadocia Balloon Flights{/0}, elige dos ofertas para la misma mañana y el mismo número de pasajeros. Comprueba cuántos minutos dura cada vuelo y si el precio incluye la recogida en tu hotel.",
     "Open menu": "Abrir menú",
     "Close menu": "Cerrar menú",
     "Link copied": "Enlace copiado",
@@ -90,6 +94,8 @@
     "Browse published guides": "Explorar las guías publicadas"
   },
   "zh": {
+    "When comparing {0}Lunar Cappadocia{/0} and {1}Cave Hotel Saksagan{/1}, check the photos of the exact room you plan to book. Ask each hotel how many steps separate that room from the street, especially if you’ll be carrying luggage.": "比较 {0}Lunar Cappadocia{/0} 和 {1}Cave Hotel Saksagan{/1} 时，请查看打算预订的具体房间的照片。如果要自己搬行李，最好分别问问两家酒店，从街上到房间要走多少级台阶。",
+    "To compare prices on {0}Cappadocia Balloon Flights{/0}, choose two offers for the same morning and passenger count. Check how many minutes you’ll spend in the air and whether each fare includes pickup from your hotel.": "在 {0}Cappadocia Balloon Flights{/0} 上比较价格时，选择同一天早上、乘客人数相同的两个方案。分别确认实际飞行时间有多少分钟，以及票价是否包括到酒店接你的费用。",
     "Open menu": "打开菜单",
     "Close menu": "关闭菜单",
     "Link copied": "链接已复制",

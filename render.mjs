@@ -332,6 +332,16 @@ function guidesPage() {
   <div class="shell final-ad">${adSlot("wide")}</div>`;
 }
 
+function comparisonNote(slug, heading) {
+  if (slug === "where-to-stay-in-cappadocia" && heading === "Göreme") {
+    return `<p>When comparing <a href="https://www.lunarcappadocia.com/en/" target="_blank" rel="noopener">Lunar Cappadocia</a> and <a href="https://www.cavehotelsaksagan.com/" target="_blank" rel="noopener">Cave Hotel Saksagan</a>, check the photos of the exact room you plan to book. Ask each hotel how many steps separate that room from the street, especially if you’ll be carrying luggage.</p>`;
+  }
+  if (slug === "cappadocia-hot-air-balloon-guide" && heading === "Compare what changes the experience") {
+    return `<p>To compare prices on <a href="https://cappadociaballoonflights.com/en" target="_blank" rel="noopener">Cappadocia Balloon Flights</a>, choose two offers for the same morning and passenger count. Check how many minutes you’ll spend in the air and whether each fare includes pickup from your hotel.</p>`;
+  }
+  return "";
+}
+
 function articlePage(article) {
   const image = imageFor(article);
   adContext = `${site.shortCode}_${article.slug}`; adSequence = 0;
@@ -345,7 +355,7 @@ function articlePage(article) {
   const sectionIcon = topicIcons[articleHub(article).slug] || "compass";
   const extraImages=articleExtras[article.slug]||[];
   const supportingImage=(index)=>extraImages[index]?`<figure class="article-supporting-image"><img src="${escapeHtml(extraImages[index].src)}"${responsiveImageAttrs(extraImages[index],"(max-width: 820px) 100vw, 760px")} alt="${escapeHtml(extraImages[index].alt)}" width="${extraImages[index].width}" height="${extraImages[index].height}" loading="lazy" decoding="async"><figcaption>${imageCredit(extraImages[index])}</figcaption></figure>`:"";
-  const sectionHtml = article.sections.map((section, index) => `${index === middle && !article.compactEditorial && !article.trimPromotions ? `${editorialIllustration(article)}${adSlot("inline", "A considered placement within this guide")}` : ""}<section class="article-section" id="${slugify(section.heading)}"><div class="article-section-heading"><span>${icon(sectionIcon)}</span><div><small>${String(index+1).padStart(2,"0")}</small><h2>${escapeHtml(section.heading)}</h2></div></div>${section.paragraphs.map((p)=>`<p>${escapeHtml(p)}</p>`).join("")}${index<2?supportingImage(index):""}${section.list ? `<ul>${section.list.map((item)=>`<li>${escapeHtml(item)}</li>`).join("")}</ul>` : ""}</section>${index === recommendationIndex && !article.compactEditorial ? gygModule(article.cmp || `${site.shortCode}_${article.slug}`, true, article) : ""}`).join("");
+  const sectionHtml = article.sections.map((section, index) => `${index === middle && !article.compactEditorial && !article.trimPromotions ? `${editorialIllustration(article)}${adSlot("inline", "A considered placement within this guide")}` : ""}<section class="article-section" id="${slugify(section.heading)}"><div class="article-section-heading"><span>${icon(sectionIcon)}</span><div><small>${String(index+1).padStart(2,"0")}</small><h2>${escapeHtml(section.heading)}</h2></div></div>${section.paragraphs.map((p)=>`<p>${escapeHtml(p)}</p>`).join("")}${comparisonNote(article.slug, section.heading)}${index<2?supportingImage(index):""}${section.list ? `<ul>${section.list.map((item)=>`<li>${escapeHtml(item)}</li>`).join("")}</ul>` : ""}</section>${index === recommendationIndex && !article.compactEditorial ? gygModule(article.cmp || `${site.shortCode}_${article.slug}`, true, article) : ""}`).join("");
   const faq = article.faq || [
     ["Should I book ahead?", "For limited-capacity experiences and peak travel periods, compare availability early. Keep weather-sensitive plans flexible and read the current cancellation terms before paying."],
     ["How current is this guide?", `This article was reviewed on ${updated}. Operational details can change, so confirm live schedules, access rules and inclusions with the provider before travel.`]
