@@ -333,6 +333,9 @@ function guidesPage() {
 }
 
 function comparisonNote(slug, heading) {
+  if (slug === "cappadocia-late-night-airport-arrival" && heading === "Book transport using the flight number") {
+    return `<p>For a direct local quote, <a href="https://www.kelebektravel.com/en" target="_blank" rel="sponsored noopener noreferrer">Kelebek Travel</a> lists shared and private transfers for Kayseri and Nevşehir airports; compare the written waiting and delay policies with the alternatives below. Kelebek Travel is affiliated with the publisher.</p>`;
+  }
   if (slug === "where-to-stay-in-cappadocia" && heading === "Göreme") {
     return `<p>When comparing <a href="https://www.lunarcappadocia.com/en/" target="_blank" rel="noopener">Lunar Cappadocia</a> and <a href="https://www.cavehotelsaksagan.com/" target="_blank" rel="noopener">Cave Hotel Saksagan</a>, check the photos of the exact room you plan to book. Ask each hotel how many steps separate that room from the street, especially if you’ll be carrying luggage.</p>`;
   }

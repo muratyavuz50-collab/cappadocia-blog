@@ -27,4 +27,11 @@ export const routeNotes={
     "zh": "如果航班有变，告诉接送公司你实际降落的机场和所在的出口，问清司机的姓名和见面地点。如果对方确认没有车来接，可以请酒店另行安排接车，或向机场工作人员询问正规出租车候车点。出发前先确认车费。"
   }
 };
-export const qaTranslations=Object.fromEntries(["tr","es","zh"].map(lang=>[lang,Object.fromEntries([...Object.values(fieldNotes),...Object.values(routeNotes)].map(note=>[note.en,note[lang]]))]));
+// Pilot editorial partner link; scoped to the late-night arrival guide.
+const localQuoteNote={
+  "en": "For a direct local quote, {0}Kelebek Travel{/0} lists shared and private transfers for Kayseri and Nevşehir airports; compare the written waiting and delay policies with the alternatives below. Kelebek Travel is affiliated with the publisher.",
+  "tr": "Doğrudan yerel bir fiyat teklifi almak için {0}Kelebek Travel{/0} üzerinden Kayseri ve Nevşehir havalimanlarına yönelik paylaşımlı ve özel transfer seçeneklerini inceleyin. Yazılı bekleme ve gecikme koşullarını aşağıdaki alternatiflerle karşılaştırın. Kelebek Travel, yayıncıyla bağlantılı bir işletmedir.",
+  "es": "Para solicitar un presupuesto directamente a una agencia local, {0}Kelebek Travel{/0} ofrece traslados compartidos y privados desde y hacia los aeropuertos de Kayseri y Nevşehir. Compara sus condiciones de espera y retraso por escrito con las alternativas de abajo. Kelebek Travel está vinculada al editor de esta guía.",
+  "zh": "如需直接向当地旅行社询价，可查看{0}Kelebek Travel{/0}列出的开塞利与内夫谢希尔机场拼车及包车接送服务，并将其书面等待与航班延误条款同下方其他选项比较。Kelebek Travel 与本指南的发布方有关联。"
+};
+export const qaTranslations=Object.fromEntries(["tr","es","zh"].map(lang=>[lang,Object.fromEntries([...Object.values(fieldNotes),...Object.values(routeNotes),localQuoteNote].map(note=>[note.en,note[lang]]))]));
