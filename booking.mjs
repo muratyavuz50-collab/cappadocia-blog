@@ -59,6 +59,8 @@ export function bookingWidget(type='accommodation', placement='cb_widget') {
 }
 
 export function bookingForArticle(article) {
+  // This guide has no verified Booking.com flight CTA; preserve other placements.
+  if (article.slug==='cappadocia-late-night-airport-arrival') return '';
   const placement = `cb_${article.slug}`;
   if (article.category==='Where to Stay') return bookingHotelSection({placement,limit:['cappadocia-hotel-guide','best-hotels-cappadocia'].includes(article.slug)?12:3,compact:true}) + bookingWidget('accommodation',placement);
   if (article.category==='Getting There') return bookingWidget('flights',placement);

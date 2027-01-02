@@ -35,3 +35,12 @@ const localQuoteNote={
   "zh": "如需直接向当地旅行社询价，可查看{0}Kelebek Travel{/0}列出的开塞利与内夫谢希尔机场拼车及包车接送服务，并将其书面等待与航班延误条款同下方其他选项比较。Kelebek Travel 与本指南的发布方有关联。"
 };
 export const qaTranslations=Object.fromEntries(["tr","es","zh"].map(lang=>[lang,Object.fromEntries([...Object.values(fieldNotes),...Object.values(routeNotes),localQuoteNote].map(note=>[note.en,note[lang]]))]));
+
+// Locale-specific date labels for the late-night arrival guide's 2027-01-02 revision.
+for (const lang of ["tr","es","zh"]) {
+  const date = {tr:"2 Ocak 2027",es:"2 de enero de 2027",zh:"2027年1月2日"}[lang];
+  const label = {tr:"Güncelleme: ",es:"Actualizado el ",zh:"更新于"}[lang];
+  qaTranslations[lang]["January 2, 2027"] = date;
+  qaTranslations[lang]["Updated {0}January 2, 2027{/0}"] = label+"{0}"+date+"{/0}";
+  qaTranslations[lang]["Updated January 2, 2027"] = label+date;
+}
